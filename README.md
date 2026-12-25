@@ -1,16 +1,20 @@
-## Hi there 👋
+Hezha Fatahi
 
-<!--
-**Hezha99/Hezha99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Student | Advanced Python Developer
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student with advanced knowledge of Python programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Passionate about programming, software development, Artificial Intelligence, and Machine Learning.
+
+Skills
+
+- Python (Advanced)
+- Computer Engineering
+
+Interests
+
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Software Development
+
+GitHub: "@Hezha99" (https://github.com/Hezha99)
